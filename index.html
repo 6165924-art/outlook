@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>פתיחת טיוטות Outlook</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- גופן יפה -->
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container">
+    <h1>יצירת טיוטות מייל ב-Outlook</h1>
+
+    <form id="mailForm">
+
+        <label>כתובת השולח (From):</label>
+        <input type="text" id="sender" required placeholder="myemail@company.com">
+
+        <label>נושא המייל:</label>
+        <input type="text" id="subject" required>
+
+        <label>נמענים (מופרדים בפסיק):</label>
+        <input type="text" id="recipients" required placeholder="example1@mail.com, example2@mail.com">
+
+        <label>תוכן ההודעה:</label>
+        <textarea id="body" rows="6" required></textarea>
+
+        <label>קובץ מצורף (PDF / Word / תמונה):</label>
+        <input type="file" id="attachment" required>
+
+        <button type="submit">פתח טיוטות ב־Outlook</button>
+
+        <p id="statusMsg"></p>
+    </form>
+</div>
+
+<script src="js.js"></script>
+</body>
+</html>

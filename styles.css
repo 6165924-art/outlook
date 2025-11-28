@@ -1,0 +1,63 @@
+body {
+    font-family: 'Heebo', sans-serif;
+    background: #f0f2f5;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 460px;
+    margin: auto;
+    margin-top: 50px;
+    background: #ffffff;
+    padding: 30px 40px;
+    border-radius: 14px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+}
+
+h1 {
+    margin-top: 0;
+    text-align: center;
+    font-weight: 600;
+    color: #333;
+}
+
+label {
+    font-size: 15px;
+    margin-bottom: 6px;
+    display: block;
+    color: #444;
+}
+
+input[type="text"],
+input[type="file"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #d0d0d0;
+    border-radius: 8px;
+    margin-bottom: 18px;
+    font-size: 15px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #0366d6;
+    color: #fff;
+    font-size: 16px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #024fa9;
+}
+
+#statusMsg {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+}
